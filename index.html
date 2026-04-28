@@ -10,9 +10,17 @@
 
 <header class="hero">
     <div class="hero-content">
+        <p class="hero-label">Portfolio · Webentwicklung</p>
         <h1>Kay Liehr</h1>
-        <p class="role">Junior Frontend / Fullstack Developer </p>
-        <p class="subtitle">Fokus auf React & moderne Webentwicklung</p>
+        <p class="role">Junior Frontend / Fullstack Developer</p>
+        <p class="subtitle">
+            Ich entwickle moderne Webanwendungen mit React, Node.js und klarer Nutzerführung.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#project-highlight" class="button primary">Projekte ansehen →</a>
+            <a href="mailto:liehr.kay@gmx.de" class="button secondary">Kontakt aufnehmen</a>
+        </div>
     </div>
 </header>
 
@@ -21,8 +29,9 @@
 <section>
     <h2>Über mich</h2>
     <p>
-       Motivierter IT-Quereinsteiger mit Fokus auf Frontend- und Fullstack-Webentwicklung.
-       Ich entwickle moderne Webanwendungen mit React, Node.js und Express und setze neue Technologien schnell und praxisnah um.
+        Motivierter IT-Quereinsteiger mit Fokus auf Frontend- und Fullstack-Webentwicklung.
+        Ich entwickle moderne Webanwendungen mit React, Node.js und Express und setze neue
+        Technologien schnell und praxisnah um.
     </p>
 </section>
 
@@ -33,121 +42,99 @@
         <li>CSS</li>
         <li>JavaScript</li>
         <li>React</li>
+        <li>Node.js</li>
+        <li>Express</li>
         <li>SQL</li>
     </ul>
 </section>
 
 <section id="project-highlight">
-    <h2>Highlight Projekt</h2>
+    <div class="section-title">
+        <p class="section-label">Highlight Projekt</p>
+        <h2>Patienten- und Medikationsverwaltung</h2>
+    </div>
 
     <div class="project-showcase">
         <div class="project-top">
             <span class="project-badge">Fullstack Projekt</span>
-            <h3>Patienten- und Medikationsverwaltung</h3>
-            <p class="project-intro">
-             Fullstack-Webanwendung zur Verwaltung von Patienten und wöchentlichen Medikationsplänen mit 
-             Login, geschütztem Zugriff und Live-Demo. Entwickelt mit React, Node.js, Express und JWT-Authentifizierung.
-            </p>
-        </div>
 
-        <div class="project-links">
-  <a href="https://github.com/KayLir-x/medicationPlan-app" target="_blank" rel="noopener noreferrer" class="project-link primary">
-    GitHub Repository
-  </a>
-  <a href="https://medication-plan-app.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link secondary">
-    Live Demo
-  </a>
-</div>
+            <p class="project-intro">
+                Fullstack-Webanwendung zur Verwaltung von Patienten und wöchentlichen
+                Medikationsplänen mit Login, geschütztem Zugriff und Live-Demo.
+                Entwickelt mit React, Node.js, Express und JWT-Authentifizierung.
+            </p>
+
+            <div class="project-links">
+                <a href="https://github.com/KayLir-x/medicationPlan-app" target="_blank" rel="noopener noreferrer" class="button primary">
+                    GitHub Repository
+                </a>
+                <a href="https://medication-plan-app.vercel.app/" target="_blank" rel="noopener noreferrer" class="button secondary">
+                    Live Demo
+                </a>
+            </div>
+        </div>
 
         <div class="project-grid">
             <div class="project-card">
-                <h4>Projektüberblick</h4>
-                <p>
-                    Entwickelt als strukturierte Fullstack-Anwendung mit React im Frontend
-                    und Express im Backend. Nutzer können sich registrieren, einloggen,
-                    Patienten verwalten und für jeden Patienten Medikamentenpläne pro Wochentag anlegen,
-                    bearbeiten und löschen.
-                </p>
-            </div>
-
-            <div class="project-card">
-                <h4>Meine Rolle</h4>
-                <p>
-                    Konzeption und Umsetzung der Benutzeroberfläche, API-Anbindung,
-                    Formularlogik, Statusmeldungen, Routing, geschützte Bereiche
-                    und zentrale CRUD-Funktionen im Frontend und Backend.
-                </p>
-            </div>
-
-            <div class="project-card">
-                <h4>Features</h4>
+                <h3>Kernfunktionen</h3>
                 <ul class="feature-list">
-                    <li>Login & Registrierung</li>
-                    <li>JWT-Authentifizierung</li>
-                    <li>Patienten anlegen, bearbeiten, löschen</li>
-                    <li>Filter nach Geschlecht</li>
+                    <li>Login und Registrierung</li>
+                    <li>Geschützte Bereiche mit JWT</li>
+                    <li>Patienten anlegen, bearbeiten und löschen</li>
                     <li>Wochenplan für Medikamente</li>
-                    <li>Einträge erstellen, bearbeiten und löschen</li>
-                    <li>Sortierung nach Uhrzeit</li>
                     <li>Fehler- und Erfolgsmeldungen im UI</li>
                 </ul>
             </div>
 
             <div class="project-card">
-                <h4>Tech Stack</h4>
+                <h3>Tech Stack</h3>
                 <div class="tech-badges">
                     <span>React</span>
-                    <span>React Router</span>
                     <span>JavaScript</span>
-                    <span>CSS</span>
                     <span>Node.js</span>
                     <span>Express</span>
                     <span>JWT</span>
-                    <span>bcrypt</span>
                     <span>REST API</span>
-                    <span>JSON Storage</span>
                 </div>
-            </div>
-
-            <div class="project-card wide">
-                <h4>Technische Highlights</h4>
-                <p>
-                    Die Anwendung trennt Frontend und Backend sauber. Im Frontend werden
-                    Patientenlisten geladen, gefiltert und bearbeitet; zusätzlich gibt es
-                    eine kalenderartige Wochenansicht für Medikationspläne. Im Backend
-                    werden Requests validiert, Tokens geprüft und Zugriffe auf Patienten
-                    sowie Einträge benutzerbezogen abgesichert.
-                </p>
-            </div>
-
-            <div class="project-card wide">
-                <h4>Warum dieses Projekt relevant ist</h4>
-                <p>
-                    Das Projekt zeigt nicht nur statisches UI, sondern echte Anwendungslogik:
-                    Authentifizierung, Routing, API-Kommunikation, Datenvalidierung,
-                    geschützte Routen und die Bearbeitung zusammenhängender Datensätze
-                    über mehrere Ansichten hinweg.
-                </p>
             </div>
         </div>
     </div>
 </section>
 
 <section>
-    <h2>Weitere Projekte</h2>
+    <div class="section-title">
+        <p class="section-label">Weitere Projekte</p>
+        <h2>JobTracker</h2>
+    </div>
 
     <div class="project">
-        <h3>Weiteres Projekt in Arbeit</h3>
         <p>
-            Aktuell arbeite ich an einem weiteren Webprojekt, um meine Kenntnisse in
-            React, API-Anbindung und moderner Frontend-Entwicklung weiter auszubauen.
+            Fullstack-Webanwendung zur Verwaltung von Bewerbungen. Nutzer können
+            Bewerbungen erfassen, den aktuellen Status verfolgen, Dokumente verwalten
+            und ihre Jobsuche strukturiert organisieren.
         </p>
+
+        <p class="tech">
+            React · Vite · Node.js · Express · Prisma · SQLite · JWT · Multer
+        </p>
+
+        <div class="project-links">
+            <a href="https://github.com/KayLir-x/job-tracker" target="_blank" rel="noopener noreferrer" class="button primary">
+                GitHub Repository
+            </a>
+            <a href="https://job-tracker-nlr2.onrender.com/" target="_blank" rel="noopener noreferrer" class="button secondary">
+                Live Demo
+            </a>
+        </div>
     </div>
 </section>
 
-<section>
+<section class="contact-section">
     <h2>Kontakt</h2>
-    <p>Email: liehr.kay@gmx.de</p>
+    <p>
+        Du möchtest mehr über meine Projekte erfahren oder mit mir in Kontakt treten?
+    </p>
+    <a href="mailto:liehr.kay@gmx.de" class="button secondary">liehr.kay@gmx.de</a>
 </section>
 
 </main>
